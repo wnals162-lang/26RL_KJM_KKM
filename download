@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.matplotlib/
+.mplconfig/
+results/
+logs/
+data/
+*.h5
+*.hdf5
+*.npz
+*.tmp
+.DS_Store
+Thumbs.db

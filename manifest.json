@@ -1,0 +1,198 @@
+{
+  "purpose": "The 12 validation-selected policies used in the recorded TEST.",
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "selection": "Full-bank VALIDATION PF utility; TEST never reselects.",
+  "checkpoint_scope": "Inference only; not optimizer-exact training resumption.",
+  "models": [
+    {
+      "method": "dqn",
+      "seed": 42,
+      "file": "trained_models/dqn_seed42.pt",
+      "training_budget_steps": 80000,
+      "selected_training_steps": 60000,
+      "selected_initialization": false,
+      "teacher_pretrained": false,
+      "sha256": "9abbcf3841326756bf7a685da5de48797cef2d5391ea59ce09cb6a955f17fed7",
+      "original_checkpoint_sha256": "ea22b6faf0d41aecabc718172fca7595ff2c71de3b591857321d4507f5a07192",
+      "bytes": 227913,
+      "tensor_keys": [
+        "network_state_dict"
+      ]
+    },
+    {
+      "method": "dqn",
+      "seed": 43,
+      "file": "trained_models/dqn_seed43.pt",
+      "training_budget_steps": 80000,
+      "selected_training_steps": 60000,
+      "selected_initialization": false,
+      "teacher_pretrained": false,
+      "sha256": "a1fd40e1447d3e6286775dd52fed6a37b77c7b0a0073baba07325b14d8220622",
+      "original_checkpoint_sha256": "dcf7cd592e9c6207c1a6ff741541d83ab86ffcd863a8e031c6dd088794b233f9",
+      "bytes": 227913,
+      "tensor_keys": [
+        "network_state_dict"
+      ]
+    },
+    {
+      "method": "dqn",
+      "seed": 44,
+      "file": "trained_models/dqn_seed44.pt",
+      "training_budget_steps": 80000,
+      "selected_training_steps": 80000,
+      "selected_initialization": false,
+      "teacher_pretrained": false,
+      "sha256": "d97bc5f39724b90024fe834c3d71fad43d2ba30d658c1a071b340d028f3df41e",
+      "original_checkpoint_sha256": "dd3bde529e0c5fc52da9ff2a3499a2a1bae010d4136ccdb9fb45c6d08b32991b",
+      "bytes": 227913,
+      "tensor_keys": [
+        "network_state_dict"
+      ]
+    },
+    {
+      "method": "ddqn",
+      "seed": 42,
+      "file": "trained_models/ddqn_seed42.pt",
+      "training_budget_steps": 80000,
+      "selected_training_steps": 80000,
+      "selected_initialization": false,
+      "teacher_pretrained": false,
+      "sha256": "0f92234adc615d18aa015dc5d2b03870b1440f5aaa075267c0d5411cc78cb0d7",
+      "original_checkpoint_sha256": "293c7b766d0e9bfae079aa0aed3d97a251cb920d465107f48ea24a249fa49cff",
+      "bytes": 227913,
+      "tensor_keys": [
+        "network_state_dict"
+      ]
+    },
+    {
+      "method": "ddqn",
+      "seed": 43,
+      "file": "trained_models/ddqn_seed43.pt",
+      "training_budget_steps": 80000,
+      "selected_training_steps": 80000,
+      "selected_initialization": false,
+      "teacher_pretrained": false,
+      "sha256": "e23c21dbb3923a9d362d7fe84c5071dc181b102e959906d86df60d3df17a2d55",
+      "original_checkpoint_sha256": "6eb6fad1921093ad34fe500a8af37c5df0ecbe855591dd7ee304b38135c0dd1b",
+      "bytes": 227913,
+      "tensor_keys": [
+        "network_state_dict"
+      ]
+    },
+    {
+      "method": "ddqn",
+      "seed": 44,
+      "file": "trained_models/ddqn_seed44.pt",
+      "training_budget_steps": 80000,
+      "selected_training_steps": 80000,
+      "selected_initialization": false,
+      "teacher_pretrained": false,
+      "sha256": "d236c9292e1261a94e6486e4d8aaad2a9eca650789b39cc38217213754693959",
+      "original_checkpoint_sha256": "db43c82b693fea2f03b568f43642afb8a5a78fa0fbfee1daafb10cd9a24e9193",
+      "bytes": 227913,
+      "tensor_keys": [
+        "network_state_dict"
+      ]
+    },
+    {
+      "method": "mappo_gru",
+      "seed": 42,
+      "file": "trained_models/mappo_gru_seed42.pt",
+      "training_budget_steps": 80000,
+      "selected_training_steps": 0,
+      "selected_initialization": true,
+      "teacher_pretrained": false,
+      "sha256": "5d5954f3ea5177c5d3df1fc6943b24aac6e82f12eb1a186ed6254dfc4099554b",
+      "original_checkpoint_sha256": "8ff590283a043c40e022f5f123f7c0104a213f96309cfbdcbab954d308e89f57",
+      "bytes": 1506065,
+      "tensor_keys": [
+        "actor_state_dict",
+        "critic_state_dict"
+      ]
+    },
+    {
+      "method": "mappo_gru",
+      "seed": 43,
+      "file": "trained_models/mappo_gru_seed43.pt",
+      "training_budget_steps": 80000,
+      "selected_training_steps": 0,
+      "selected_initialization": true,
+      "teacher_pretrained": false,
+      "sha256": "8a136fe8e2128566fb17397c964168537ad1636e1094feea2b48f28a004c6772",
+      "original_checkpoint_sha256": "f5f69435a98bf1eeda3ed04b7856bfae52c983b50cd836d5753805f2013a4e2a",
+      "bytes": 1506065,
+      "tensor_keys": [
+        "actor_state_dict",
+        "critic_state_dict"
+      ]
+    },
+    {
+      "method": "mappo_gru",
+      "seed": 44,
+      "file": "trained_models/mappo_gru_seed44.pt",
+      "training_budget_steps": 80000,
+      "selected_training_steps": 0,
+      "selected_initialization": true,
+      "teacher_pretrained": false,
+      "sha256": "1452ee696f8fc0ba0a3a4b0fcdb6139f464f08c57e37c97388003e393eb7cd92",
+      "original_checkpoint_sha256": "fb21d87c79bbdb482d3ac036e8ad57d27c8c3b07cc853fbc09865247599438c9",
+      "bytes": 1506065,
+      "tensor_keys": [
+        "actor_state_dict",
+        "critic_state_dict"
+      ]
+    },
+    {
+      "method": "mappo_gru_bc",
+      "seed": 42,
+      "file": "trained_models/mappo_gru_bc_seed42.pt",
+      "training_budget_steps": 80000,
+      "selected_training_steps": 60000,
+      "selected_initialization": false,
+      "teacher_pretrained": true,
+      "sha256": "83f20bf3356d1db13554b6a4542dadf38d28cda587cd894f407fa9ea6de79ee6",
+      "original_checkpoint_sha256": "71c2b175d87fb3e8e03108ce2a69bfd12b584e7c957cd67aaa48da452b6182c3",
+      "bytes": 1507793,
+      "tensor_keys": [
+        "actor_state_dict",
+        "critic_state_dict"
+      ]
+    },
+    {
+      "method": "mappo_gru_bc",
+      "seed": 43,
+      "file": "trained_models/mappo_gru_bc_seed43.pt",
+      "training_budget_steps": 80000,
+      "selected_training_steps": 80000,
+      "selected_initialization": false,
+      "teacher_pretrained": true,
+      "sha256": "fc33a85d4deafb5913a00d41da2839d7c5d45f43b055f7f5b4ffb69436d50f48",
+      "original_checkpoint_sha256": "445e8379b1629ee295608e2622f5f2735f3c517a5c0727dd422f16d901c5b8ac",
+      "bytes": 1507793,
+      "tensor_keys": [
+        "actor_state_dict",
+        "critic_state_dict"
+      ]
+    },
+    {
+      "method": "mappo_gru_bc",
+      "seed": 44,
+      "file": "trained_models/mappo_gru_bc_seed44.pt",
+      "training_budget_steps": 80000,
+      "selected_training_steps": 80000,
+      "selected_initialization": false,
+      "teacher_pretrained": true,
+      "sha256": "3112f85c768e10d0ebb13a6e9fed09394e4318f0082b868e023a51fa07a017f8",
+      "original_checkpoint_sha256": "1615e0829a6cddd15bb865cf0f2f1fa14c4825adeca01cc297342cddd3a7cce7",
+      "bytes": 1507793,
+      "tensor_keys": [
+        "actor_state_dict",
+        "critic_state_dict"
+      ]
+    }
+  ]
+}
